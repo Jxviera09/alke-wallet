@@ -1,0 +1,25 @@
+body {
+  background-color:rgb(227, 247, 250);
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.contact-name{
+  color:rgb(3, 81, 117);
+  font-weight: bold;
+}
+
+.list-group-item{
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+section {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  border-bottom: 3px solid #48bdd1;
+}
